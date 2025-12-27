@@ -1,0 +1,2 @@
+# Ztockly-ScalperApp-V8
+7.3.3
